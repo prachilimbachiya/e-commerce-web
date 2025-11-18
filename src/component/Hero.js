@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { Col, Row } from 'react-bootstrap'
 import { FaStar } from "react-icons/fa6";
 import Slider from "react-slick";

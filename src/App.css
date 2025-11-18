@@ -320,6 +320,7 @@
 }
 .timer_div{
     margin: 24px 0;
+
 }
 
 .timer-box {
@@ -352,12 +353,14 @@
 }
 
 .stock-bar {
-    height: 6px;
+    height: 5px;
+
 }
 
 .stock-bar .progress-bar {
-    width: 30%;
+    width: 15%;
     background: #dc3545;
+
 }
 
 /* Size Buttons */
@@ -370,10 +373,8 @@
 .size-btn {
     border: 1px solid #222;
     padding: 6px 14px;
-    background: white;
-    cursor: pointer;
+    cursor:pointer;
 }
-
 /* Color Circles */
 .color-box {
     display: flex;
@@ -386,6 +387,9 @@
     height: 35px;
     border-radius: 50%;
     border: 1px solid #ddd;
+    outline: 1px solid #000;
+    outline-offset: 4px;
+    margin-right: 10px;
 }
 
 .color-circle.blue { background: #4c74a8; }
@@ -422,7 +426,10 @@
 
 /* Add to Cart Button */
 .add-cart-btn {
-    padding: 10px 30px;
+    width: 100%;
+}
+.add-cart-btn:hover a{
+    color: #fff !important;
 }
 
 /* Links */
@@ -433,12 +440,12 @@
 }
 
 .link-row span {
-    color: #666;
+     color:black;
     cursor: pointer;
 }
 
 /* Delivery */
-.delivery,
+
 .shipping {
     font-size: 14px;
     margin-bottom: 5px;
@@ -447,15 +454,19 @@
 /* Secure Checkout */
 .secure-box {
     text-align: center;
-    background: #f8f8f8;
-    padding: 15px;
-    border-radius: 8px;
-    border: 1px solid #ddd;
+    background-color:#F8F8F8;
+    padding:25px;
+    margin-top:20px;
+    height: 100px;
+   
 }
 
 .secure-text {
-    font-size: 14px;
-    color: #666;
+    font-size: 17px;
+   padding:15px;
+   font-weight: 500;
+   color:black;
+
 }
 
 

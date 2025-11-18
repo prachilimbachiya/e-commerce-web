@@ -5,6 +5,11 @@ import "slick-carousel/slick/slick-theme.css";
 import { Link } from 'react-router-dom';
 import { MdStarRate } from "react-icons/md";
 import { MdOutlineStarOutline } from "react-icons/md";
+import { FiShare2 } from "react-icons/fi";
+import { GoQuestion } from "react-icons/go";
+import { TbArrowsDownUp } from "react-icons/tb";
+import { TbTruckDelivery } from "react-icons/tb";
+import { PiShippingContainerThin } from "react-icons/pi";
 
 
 const About = () => {
@@ -22,62 +27,10 @@ const About = () => {
   return (
 
     <>
-      <div class="container">
+      <div class="container pt-5 ">
         <div class="row">
           <div class="col-md-6">
-            {/* <div class="row">
-              <div class="col-md-3">
-                <div className="slider-container">
-                  <Slider {...settings}>
-                    <div>
-                      <h3>1</h3>
-                    </div>
-                    <div>
-                      <h3>2</h3>
-                    </div>
-                    <div>
-                      <h3>3</h3>
-                    </div>
-                    <div>
-                      <h3>4</h3>
-                    </div>
-                    <div>
-                      <h3>5</h3>
-                    </div>
-                    <div>
-                      <h3>6</h3>
-                    </div>
-                  </Slider>
-                </div>
-              </div>
-
-              <div class="col-md-9">
-                <Slider {...setting}>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-                  </div>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-
-                  </div>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-
-                  </div>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-
-                  </div>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-
-                  </div>
-                  <div>
-                    <img src={require('../agirl.png')} width={'100%'} ></img>
-
-                  </div>
-                </Slider>
-              </div> */}
+           
 
             <div className='row'>
               <div className='col-3'>
@@ -147,7 +100,7 @@ const About = () => {
 
 
 
-          <div class="col-12 col-md-6 product-details">
+          <div class="col-12 col-md-6 product-details px-3">
 
 
             <h6 class="brand pt-3">FASCO</h6>
@@ -175,7 +128,7 @@ const About = () => {
 
             <p class="info-line">👁️ 24 people are viewing this right now</p>
 
-            <div className="timer_div d-inline-flex">
+            <div className="timer_div ">
               <div className="timer-box d-flex align-items-center justify-content-between">
                 <span className="label">Hurry up! Sale ends in:</span>
                 <div>
@@ -195,12 +148,12 @@ const About = () => {
             </div>
 
 
-            <h6 class="section-title">Size: M</h6>
+            <h6 class="section-title pt-3">Size: M</h6>
             <div class="size-box">
-              <button class="size-btn">M</button>
-              <button class="size-btn">L</button>
-              <button class="size-btn">XL</button>
-              <button class="size-btn">XXL</button>
+              <button type="button" class=" btn btn-dark size-btn">M</button>
+              <button  type="button" class=" btn  btn-outline-dark size-btn">L</button>
+              <button    type="button"class="btn   btn-outline-dark size-btn">XL</button>
+              <button  type="button" class=" btn   btn-outline-dark size-btn">XXL</button>
             </div>
 
 
@@ -218,23 +171,23 @@ const About = () => {
                 <input type="text" class="qty-input" value="1"></input>
                 <button class="qty-btn">+</button>
               </div>
-
-              <button class="btn btn-dark add-cart-btn"><Link to='/Addcart' className='nav-link'>Add to cart</Link></button>
+              <button class="btn btn-outline-dark add-cart-btn "><Link to='/Addcart' className='nav-link'>Add to cart</Link></button>
             </div>
 
 
             <div class="link-row">
-              <span>⇆ Compare</span>
-              <span>❓ Ask a question</span>
-              <span>🔗 Share</span>
+              <span><TbArrowsDownUp /> Compare</span>
+              <span><GoQuestion />  Ask a question</span>
+              <span><FiShare2 /> Share</span>
             </div>
 
 
-            <p class="delivery">🚚 <strong>Estimated Delivery:</strong> Jul 30 - Aug 03</p>
-            <p class="shipping">📦 <strong>Free Shipping:</strong> On all orders over $75</p>
+            <div><TbTruckDelivery /> <strong> Estimated Delivery:</strong> Jul 30 - Aug 03</div>
+             <div><PiShippingContainerThin /><strong> Free Shipping:</strong> On all orders over $75</div>
 
 
             <div class="secure-box">
+              <img src={require('../trustbag.png')}></img>
 
               <p class="secure-text">Guarantee safe & secure checkout</p>
             </div>
